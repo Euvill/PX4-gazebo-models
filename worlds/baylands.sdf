@@ -45,6 +45,14 @@
         <relative_to>park</relative_to>
       </pose>
     </include>
+    <include>
+      <uri>
+        ../models/aruco/aruco.sdf
+      </uri>
+      <pose>0 0 0.05 0 0 0
+        <relative_to>park</relative_to>
+      </pose>
+    </include>
     <spherical_coordinates>
       <surface_model>EARTH_WGS84</surface_model>
       <world_frame_orientation>ENU</world_frame_orientation>
